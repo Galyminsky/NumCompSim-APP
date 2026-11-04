@@ -1,49 +1,36 @@
-**Privacy Policy**
+NUMCOMPSIM PRIVACY POLICY
+Effective date: November 5, 2026
 
-Yuriy Galyaminsky built the NumCompSim app as a Free app. This SERVICE is provided by Yuriy Galyaminsky at no cost and is intended for use as is.
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+1. About the App
+NumCompSim is a free educational Android application developed by Yuriy Galyaminsky. It is intended for children aged 6 to 12 and helps them practice mathematical skills. This policy describes how data may be processed when using the application.
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at NumCompSim unless otherwise defined in this Privacy Policy.
+2. Information Provided by Users
+Mathematical exercises do not require registration or the submission of a name, email address, phone number, or other contact information. Core gameplay is available without an internet connection.
 
-**Information Collection and Use**
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information, including but not limited to Yuriy Galyaminsky. The information that I request will be retained on your device and is not collected by me in any way.
-The app does use third-party services that may collect information used to identify you.
-Link to the privacy policy of third-party service providers used by the app
+3. Firebase Analytics
+The application uses Google Analytics for Firebase to understand how NumCompSim is used and to improve the application. The service may automatically process usage events, session information, app and operating system versions, device characteristics, an app instance identifier, and approximate location inferred from network information. Data is processed by Google services under their applicable policies.
+The application is configured to exclude the Android Advertising ID (AD_ID) permission, disable Advertising ID collection through Firebase Analytics, and disable ad personalization signals. The application does not show personalized advertising to children.
+More information: https://firebase.google.com/support/privacy
 
-*   [Google Play Services](https://www.google.com/policies/privacy/)
-*   [Google Analytics for Firebase](https://firebase.google.com/policies/analytics)
-*   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
+4. Google Play Games Services
+The application includes an integration with Google Play Games Services. Depending on the service configuration and Google account settings, Google may process technical information and Play Games profile data. Signing in to Play Games is not required to complete mathematical exercises.
+Google Privacy Policy: https://policies.google.com/privacy
 
-**Log Data**
-I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+5. Children's Privacy
+The application does not require children to provide their names, photographs, contacts, addresses, or other personal details to solve exercises. The developer does not sell user data or use analytics for personalized advertising to children. The third-party services described above may process technical data. Parents and legal guardians may send privacy-related inquiries to the email address below.
 
-**Cookies**
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
-his Service does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+6. Permissions
+The application uses internet access permission for integrated Google services. Core gameplay does not request access to the camera, microphone, contacts, precise location, or personal files.
 
-**Service Providers**
-I may employ third-party companies and individuals due to the following reasons:
+7. Data Sharing, Retention, and Deletion
+Technical information and usage events may be sent to Google through Firebase Analytics and Google Play Games Services. Retention and deletion of data processed by these services depend on their policies and settings. Uninstalling the application does not necessarily immediately delete data previously processed by third-party services. For questions about data processing or requests to delete data accessible to the developer, contact the email address below.
 
-*   To facilitate our Service;
-*   To provide the Service on our behalf;
-*   To perform Service-related services; or
-*   To assist us in analyzing how our Service is used.
+8. Security
+The developer aims to limit data processing to necessary purposes. No method of electronic data transmission or storage can guarantee absolute security.
 
-I want to inform users of this Service that these third parties have access to their Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+9. Changes to This Policy
+This policy may be updated when the application, third-party services, or applicable requirements change. The current version will be published by the developer.
 
-**Security**
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
-
-**Links to Other Sites**
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
-
-**Children’s Privacy**
-These Services do not address anyone under the age of 6. I do not knowingly collect personally identifiable information from children under 6 years of age. In the case I discover that a child under 6 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do the necessary actions.
-
-**Changes to This Privacy Policy**
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
-This policy is effective as of 2023-01-18
-
-**Contact Us**
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at jobforandroid@proton.me.
+10. Contact
+Developer: Yuriy Galyaminsky
+Email: galyaminsky@gmail.com
