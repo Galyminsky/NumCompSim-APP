@@ -84,3 +84,12 @@ Developer: Yuriy Galyaminsky
 Application: СчётЕнот: Математика для детей
 
 Email: galyaminsky@gmail.com
+
+
+---
+
+### Official Enot website
+
+- [СчётЕнот — official app page](https://enot.kids/schetenot/)
+- [Privacy Policy (English)](https://enot.kids/en/schetenot/privacy/)
+- [Terms of Use (English)](https://enot.kids/en/schetenot/terms/)
